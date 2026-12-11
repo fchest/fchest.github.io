@@ -36,6 +36,8 @@ Organizer
 ======
 * [The First Chinese Auditory Attention Decoding Challenge](http://www.iscslp2024.com/ChineseAAD)
 * [EEG-based Auditory Attention Decoding Challenge (EEG-AAD) ](https://fchest.github.io/icassp-aad/)
+* [ICASSP 2027 EEG-sAAD Challenge](https://www.codabench.org/competitions/17856/)
+* [RTC-SDD: Speech Deepfake Detection Challenge in Real-Time Communication](https://www.junxue.tech/rtc-sdd-challenge/#home)
 
 Standard Development
 ======
